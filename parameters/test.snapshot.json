@@ -1,0 +1,47 @@
+{
+  "predictedResources": [
+    {
+      "id": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-test001",
+      "type": "Microsoft.Storage/storageAccounts",
+      "name": "stcomandina-test001",
+      "apiVersion": "2023-05-01",
+      "location": "eastus",
+      "sku": {
+        "name": "Standard_LRS"
+      },
+      "kind": "StorageV2",
+      "properties": {
+        "supportsHttpsTrafficOnly": true,
+        "minimumTlsVersion": "TLS1_2",
+        "allowBlobPublicAccess": false
+      }
+    },
+    {
+      "id": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-test001/blobServices/default",
+      "type": "Microsoft.Storage/storageAccounts/blobServices",
+      "name": "stcomandina-test001/default",
+      "apiVersion": "2023-05-01",
+      "properties": {
+        "deleteRetentionPolicy": {
+          "enabled": true,
+          "days": 14
+        }
+      }
+    },
+    {
+      "id": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-test001/blobServices/default/containers/documentos",
+      "type": "Microsoft.Storage/storageAccounts/blobServices/containers",
+      "name": "stcomandina-test001/default/documentos",
+      "apiVersion": "2023-05-01",
+      "properties": {
+        "publicAccess": "None"
+      }
+    }
+  ],
+  "diagnostics": [],
+  "outputs": {
+    "containerNameOutput": "documentos",
+    "storageAccountId": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-test001",
+    "retentionConfigured": 14
+  }
+}
