@@ -40,8 +40,8 @@
   ],
   "diagnostics": [],
   "outputs": {
-    "containerNameOutput": "documentos",
     "storageAccountId": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-test001",
+    "containerNameOutput": "documentos",
     "retentionConfigured": 14
   }
 }
