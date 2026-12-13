@@ -1,11 +1,11 @@
 {
   "predictedResources": [
     {
-      "id": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-dev001",
+      "id": "[resourceId(subscription().subscriptionId, resourceGroup().name, 'Microsoft.Storage/storageAccounts', 'stcomandinadev001')]",
       "type": "Microsoft.Storage/storageAccounts",
-      "name": "stcomandina-dev001",
+      "name": "stcomandinadev001",
       "apiVersion": "2023-05-01",
-      "location": "eastus",
+      "location": "brazilsouth",
       "sku": {
         "name": "Standard_LRS"
       },
@@ -17,9 +17,9 @@
       }
     },
     {
-      "id": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-dev001/blobServices/default",
+      "id": "[resourceId(subscription().subscriptionId, resourceGroup().name, 'Microsoft.Storage/storageAccounts/blobServices', 'stcomandinadev001', 'default')]",
       "type": "Microsoft.Storage/storageAccounts/blobServices",
-      "name": "stcomandina-dev001/default",
+      "name": "stcomandinadev001/default",
       "apiVersion": "2023-05-01",
       "properties": {
         "deleteRetentionPolicy": {
@@ -29,9 +29,9 @@
       }
     },
     {
-      "id": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-dev001/blobServices/default/containers/documentos",
+      "id": "[resourceId(subscription().subscriptionId, resourceGroup().name, 'Microsoft.Storage/storageAccounts/blobServices/containers', 'stcomandinadev001', 'default', 'documentos')]",
       "type": "Microsoft.Storage/storageAccounts/blobServices/containers",
-      "name": "stcomandina-dev001/default/documentos",
+      "name": "stcomandinadev001/default/documentos",
       "apiVersion": "2023-05-01",
       "properties": {
         "publicAccess": "None"
@@ -40,8 +40,8 @@
   ],
   "diagnostics": [],
   "outputs": {
-    "retentionConfigured": 7,
-    "storageAccountId": "/subscriptions/aaaa0a0a-bb1b-cc2c-dd3d-eeeeee4e4e4e/resourceGroups/snapshot-test-rg/providers/Microsoft.Storage/storageAccounts/stcomandina-dev001",
-    "containerNameOutput": "documentos"
+    "storageAccountId": "[resourceId(subscription().subscriptionId, resourceGroup().name, 'Microsoft.Storage/storageAccounts', 'stcomandinadev001')]",
+    "containerNameOutput": "documentos",
+    "retentionConfigured": 7
   }
 }

@@ -1,7 +1,6 @@
-
 using '../main.bicep'
 
-param storageAccountName = 'stcomandina-test001'
-param containerName = 'documentos'
+param storageAccountName = 'stcomandinatest001'
+param location = 'brazilsouth'
 param retentionDays = 14
-param location = 'eastus'
+param containerName = 'documentos'
